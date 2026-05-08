@@ -1,0 +1,8 @@
+[
+{"id":1,"res":"Role/1","atk":5,"defaultWeapon":4,"type":2,"hitEff":"eff/1","lockMoney":100,"hp":100,"tips":"最帅气的男人"},
+{"id":2,"res":"Role/2","atk":7,"defaultWeapon":4,"type":2,"hitEff":"eff/2","lockMoney":300,"hp":100,"tips":"最威猛的男人"},
+{"id":3,"res":"Role/3","atk":4,"defaultWeapon":4,"type":1,"hitEff":"eff/3","lockMoney":0,"hp":100,"tips":"最善良的男人"},
+{"id":4,"res":"Role/4","atk":15,"defaultWeapon":4,"type":2,"hitEff":"eff/4","lockMoney":2000,"hp":100,"tips":"最邪恶的男人"},
+{"id":5,"res":"Role/5","atk":8,"defaultWeapon":4,"type":2,"hitEff":"eff/5","lockMoney":500,"hp":100,"tips":"最可爱的男人"},
+{"id":6,"res":"Role/6","atk":10,"defaultWeapon":2,"type":2,"hitEff":"eff/6","lockMoney":1000,"hp":100,"tips":"最励志的男人"}
+]

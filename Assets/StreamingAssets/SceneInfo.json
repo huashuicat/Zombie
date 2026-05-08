@@ -1,0 +1,5 @@
+[
+{"id":1,"imgRes":"SceneImg/GameScene1","name":"疯狂树林","sceneName":"GameScene 1","tips":"啦啦啦啦啦啦","money":200,"towerHp":100},
+{"id":2,"imgRes":"SceneImg/GameScene2","name":"极寒雪地","sceneName":"GameScene 2","tips":"寒冷的很","money":200,"towerHp":100},
+{"id":3,"imgRes":"SceneImg/GameScene3","name":"熔岩旱土","sceneName":"GameScene 3","tips":"哈哈哈哈哈啊","money":200,"towerHp":100}
+]
